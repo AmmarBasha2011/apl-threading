@@ -69,5 +69,5 @@ THREADING_HELP = [
 ]
 
 IMPORT_NAME = "threading"
-IMPORT_CHECK = "threading\."
+IMPORT_CHECK = r"threading\."
 IMPORT_STATEMENT = "import threading"
