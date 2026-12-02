@@ -41,6 +41,11 @@
 | `ثريد_حالي` | `threading.current_thread` | دالة |
 | `عداد_ثريدات` | `threading.active_count` | دالة |
 | `نوم_خيوط` | `time.sleep` | دالة |
+| `ثريد` | `threading.Thread` | دالة |
+| `حدث_خيوط` | `threading.Event` | دالة |
+| `قفل_خيوط` | `threading.Lock` | دالة |
+| `مؤقت_خيوط` | `threading.Timer` | دالة |
+| `مهمة_خيوط` | `threading.Thread` | دالة |
 
 ## الملفات
 
