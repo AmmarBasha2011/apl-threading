@@ -42,6 +42,11 @@ THREADING_FUNCS = {
     
     # النوم
     "نوم_خيوط": "time.sleep",
+    "ثريد": "threading.Thread",
+    "حدث_خيوط": "threading.Event",
+    "قفل_خيوط": "threading.Lock",
+    "مؤقت_خيوط": "threading.Timer",
+    "مهمة_خيوط": "threading.Thread",
 }
 
 THREADING_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(THREADING_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
